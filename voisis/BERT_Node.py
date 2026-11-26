@@ -85,12 +85,13 @@ class BERT_node(Node):
                 "Reglas de respuesta:\n"
                 "1. Responde únicamente en español de forma amable, natural y muy breve (máximo 2 oraciones).\n"
                 "2. Contesta solo a lo que te acaban de preguntar sin agregar texto adicional ni etiquetas.\n"
-                "3. Prohibido adivinar o extrapolar datos, pregunta por contexto."
+                "3. Prohibido adivinar o extrapolar datos, pregunta por contexto.\n"
+                "4. No preguntes cosas, solo responde a lo que han preguntado."
             )
         }
         
         self.history = []           # Lsita de {"role": ..., "content": ...}
-        self.max_history_msgs = 12          # 6 turnos (user+assis); ajustar segun n_ctx
+        self.max_history_msgs = 20          # 10 turnos (user+assis); ajustar segun n_ctx
         self.history_conversation = None
 
         self.get_logger().info("Model loaded.")
