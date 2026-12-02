@@ -27,7 +27,8 @@ setup(
              'smartVAD_Node = voisis.smartVAD_Node:main',
              'whisper_Node = voisis.whisper_Node:main',
              'BERT_Node = voisis.BERT_Node:main',
-             'Omni_Node = voisis.Omni_Node:main'
+             'Omni_Node = voisis.Omni_Node:main',
+             'emotions_classifier_Node = voisis.emotions_classifier_Node:main',
      ],
    },
 )

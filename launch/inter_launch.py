@@ -31,12 +31,17 @@ def generate_launch_description():
         executable = 'whisper_Node',
         output = 'screen'
     )
+    
+    emotions_node = Node(
+        package = pkg,
+        executable = 'emotions_classifier_Node'    )
 
     return LaunchDescription([
         BERT_Node,
         omni_node,
         smart_node,
-        whisper_node
+        whisper_node,
+        emotions_node
     ])
 
 def main(args=None):
